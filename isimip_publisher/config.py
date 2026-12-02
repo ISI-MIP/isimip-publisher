@@ -18,6 +18,9 @@ RIGHTS_CHOICES = (
     'BY-SA',
     'BY-NC',
     'BY-NC-SA',
+    'PDDL',
+    'ODC-BY',
+    'ODbL',
 )
 
 
